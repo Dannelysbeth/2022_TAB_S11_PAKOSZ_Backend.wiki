@@ -39,7 +39,7 @@ Endpointy aplikacji przedstawione na podstawie zrzutu ekranu z aplikacji Postman
 </p>
 
 Przykładowa dokumentacja API płatności:
-link: [API płatności](https://app.swaggerhub.com/apis-docs/SkiSlope/Payments/1.0.0)
+[link](https://app.swaggerhub.com/apis-docs/SkiSlope/Payments/1.0.0)
 
 # Opis implementacji najważniejszych funkcjonalności - Backend
 
@@ -62,9 +62,19 @@ Poniżej przedstawiony został przepływ procesu logowania użytkownika poprzez 
 ## Połącznie z systemem płatności
 Płatności za bilety oraz karnety są wykonywane całkowicie za pomocą payPal.
 
+<p align="center">
+  <img width="25%" height="25%" src="https://user-images.githubusercontent.com/72508414/178113267-0960ff55-a10b-41a7-8966-e32d7b4fd5cd.png">
+</p>
+
 ## Generowanie raportów
 Istnieją dwa rodzaje raportów. Raporty dla klientów oraz administratorów generowane są za pomocą JasperReport. 
 Przykład raportu wygenerowanego dla klienta:
+
+<p align="center">
+  <img width="50%" height="50%" src="https://user-images.githubusercontent.com/72508414/178113397-552b8ec7-e283-4305-a6a4-5aa06c225cd2.png">
+</p>
+
+
 
 # Technologie używane do stworzenia Backend'u
 * Java,
