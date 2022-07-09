@@ -1,7 +1,6 @@
-# **SkiSlope - Stacja narciarska**
-  _REST API studenckiego projektu odpowiedzialnego za obsługę stacji narciarskiej._ 
+_REST API studenckiego projektu odpowiedzialnego za obsługę stacji narciarskiej._ 
   
-## Opis projektu
+# Opis projektu
 Projekt umożliwia obsługę stacji narciarskiej poprzez dostarczenie niezbędnych funkcjonalności.
 Funkcjonalności dostarczone są przez trzy aplikacje:
 * strone WWW (ReactJS),
@@ -9,7 +8,7 @@ Funkcjonalności dostarczone są przez trzy aplikacje:
 * skaner kodów QR - bramka narciarska (Unity).
 Wszystkie komponenty połączone są ze sobą poprzez REST API zawarte w powyższym repozytorium.
 
-## Najważniejsze funkcjonalności projektu
+# Najważniejsze funkcjonalności projektu
 * Logowanie oraz rejestracja użytkownika,
 * Uwierzytelnianie za pomocą konta Google,
 * Możliwość zakupu biletu/karnetu korzystając z systemu płatności,
@@ -24,7 +23,7 @@ Diagram przedstawiający przypadki użycia niezbędne do działania projektu. Ba
   <img width="75%" height="75%" src="https://github.com/DamianPurgal/2022_TAB_S11_PAKOSZ_Backend/blob/main/readmeImages/UseCases.png">
 </p>
 
-## Schemat bazy danych (MySQL)
+# Schemat bazy danych (MySQL)
 Schemat bazy danych utworzonej w MySQL.
 
 <p align="center">
@@ -32,7 +31,7 @@ Schemat bazy danych utworzonej w MySQL.
 </p>
 
 
-## Endpoints
+# Endpoints
 Endpointy aplikacji przedstawione na podstawie zrzutu ekranu z aplikacji Postman.
 
 <p align="center">
@@ -78,7 +77,7 @@ Przykład raportu wygenerowanego dla klienta:
 * PayPal API,
 * JasperReport.
 
-Przydatne aplikacje przy tworzeniu Backendu:
+# Przydatne aplikacje przy tworzeniu Backendu:
 * Postman,
 * Github,
 * Swagger,
